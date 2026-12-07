@@ -1,4 +1,4 @@
 package hackerrank.search;
 
-public class PairsTest {
+public class TripleSumAlgo {
 }
