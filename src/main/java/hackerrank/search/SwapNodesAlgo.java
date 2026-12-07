@@ -5,13 +5,13 @@ import java.util.List;
 
 public class SwapNodesAlgo {
 
-    /*
+    /**
      * Complete the 'swapNodes' function below.
-     *
      * The function is expected to return a 2D_INTEGER_ARRAY.
      * The function accepts following parameters:
-     *  1. 2D_INTEGER_ARRAY indexes
-     *  2. INTEGER_ARRAY queries
+     * @param indexes 2D_INTEGER_ARRAY
+     * @param queries INTEGER_ARRAY
+     * @return 2D_INTEGER_ARRAY
      */
     public static List<List<Integer>> swapNodes(List<List<Integer>> indexes, List<Integer> queries) {
         int n = indexes.size();
